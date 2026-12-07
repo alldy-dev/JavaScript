@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-black: #000000;
+    --color-white: #ffffff; 
+    --color-yellow: #f7b63b;
+}
+
+body {
+    background-color: var(--color-black);
+    color: var(--color-yellow);
+    margin: 30px 0px 0px 30px;
+}
+
+label {
+    display: block;
+    margin: 10px 0px 7px 0px;
+}
+
+input {
+    padding: 8px 0px 8px 20px;
+    margin: 5px 5px 5px 5px;
+    border-radius: 6px;
+    width: 270px;
+}
+
+button {
+    padding: 8px;
+    border-radius: 6px;
+    background-color: #1f5eff;
+    color: var(--color-white);
+    font-weight: 550;
+}
+
+button:hover {
+    background-color: #76b0fb;
+    color: rgb(88, 88, 88);
+}
+button:active {
+    color: #ffa600;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imagens/favicon.svg">
+</head>
+
+<body>
+    <main>
+        <h1>Buscador del clima </h1>
+        <form action="#">
+            <label for="clima">¿Qué tiempo hace en tu ciudad?</label>
+            <div class="buscador-box">
+                <svg class="icono-busqueda" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <line x1="16" y1="16" x2="21" y2="21"></line>
+                </svg>
+                <input type="text" id="ciudad" placeholder="Madrid, España"><button type="submit" id="buscar">Buscar</button>
+            </div>
+        </form>
+        <section id="resultado"></section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
